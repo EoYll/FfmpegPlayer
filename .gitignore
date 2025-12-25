@@ -1,0 +1,6 @@
+
+build/
+video/
+thirdparty/
+
+*.user

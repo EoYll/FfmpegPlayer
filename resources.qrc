@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Res/playFunc/last.svg</file>
+        <file>Res/playFunc/next.svg</file>
+        <file>Res/playFunc/pause.svg</file>
+        <file>Res/playFunc/play.svg</file>
+        <file>Res/playFunc/SkipBack10.svg</file>
+        <file>Res/playFunc/SkipForward10.svg</file>
+        <file>Res/playFunc/openfile.svg</file>
+        <file>Res/playFunc/internet.svg</file>
+    </qresource>
+</RCC>
